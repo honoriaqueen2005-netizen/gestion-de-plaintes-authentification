@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connexion | Gestion des plaintes</title>
+    <link rel="stylesheet" href="./connexion.css">
+</head>
+<body>
+
+    <main class="container">
+
+        <div class="header">
+            <span class="logo">ESIG</span>
+            <h1>Connectez vous</h1>
+            <p>Rejoignez la plateforme de gestion des plaintes.</p>
+        </div>
+
+        <!-- Formulaires -->
+        <div class="form-wrapper">
+
+            <!-- ETUDIANT -->
+            <form class="register-form active" id="etudiant">
+
+                <h2>Connexion étudiant</h2>
+                <p class="description">Renseignez vos informations personnelles.</p>
+
+                <div class="field">
+                    <label>Email</label>
+                    <input type="email" placeholder="exemple@email.com" class="emailEtudiant" required>
+                </div>
+
+                <div class="field">
+                    <label>Mot de passe</label>
+                    <input type="password" placeholder="Votre mot de passe" class="passwordEtudiant" required>
+                </div>
+
+                
+
+                <button type="submit" class="submit-btn">
+                     Me connecter
+                </button>
+
+            </form>
+            
+
+        </div>
+
+        <p class="footer">
+            Vous n'avez pas encore de compte ?
+            <a href="inscription.html">S'inscrire</a>
+        </p>
+
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="connexion.js"></script>
+</body>
+</html>
